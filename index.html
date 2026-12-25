@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Esraa Tamer Nagah — Software, Odoo & Web Developer, AI & Hardware Systems Engineer Portfolio." />
+  <title>Esraa Tamer Nagah | Interactive Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <!-- Interactive Starfield & Ambient Orbs -->
+  <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <nav id="navbar" class="navbar glass-panel" aria-label="Primary Navigation">
+    <a href="#hero" class="nav-brand">
+      <span class="nav-brand-dot" aria-hidden="true"></span>
+      <span>Esraa.</span>
+    </a>
+
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul id="nav-links" class="nav-links">
+      <li><a href="#hero" class="is-active">Home</a></li>
+      <li><a href="#about">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Game-Like Scene Progress HUD -->
+  <aside class="scene-hud" aria-label="Section Progress">
+    <a href="#hero" class="hud-dot is-active" data-label="01 // Origin"></a>
+    <a href="#about" class="hud-dot" data-label="02 // Arsenal"></a>
+    <a href="#projects" class="hud-dot" data-label="03 // Missions"></a>
+    <a href="#certificates" class="hud-dot" data-label="04 // Vault"></a>
+    <a href="#contact" class="hud-dot" data-label="05 // Comms"></a>
+  </aside>
+
+  <main>
+    <!-- 01. Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge glass-panel">
+            <span class="hero-badge-pulse" aria-hidden="true"></span>
+            <span>SYSTEM ONLINE // READY TO BUILD</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-gradient">Esraa Tamer<br />Nagah</span>
+          </h1>
+
+          <div class="hero-role" aria-live="polite">
+            <span>&gt; </span><span id="typed-role"></span><span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-desc">
+            Engineering intelligent AI workflows, scalable Odoo &amp; web applications, and precision hardware prototypes — crafted with clean architecture and cinematic attention to detail.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-shimmer btn-shimmer--primary">Explore Missions ↗</a>
+            <a href="#certificates" class="btn-shimmer btn-shimmer--ghost">3D Certificate Vault</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card glass-panel">
+              <div class="stat-value">5+</div>
+              <div class="stat-label">Engineering Projects</div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-value">6</div>
+              <div class="stat-label">Verified Certificates</div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-value">210h+</div>
+              <div class="stat-label">Intensive Training</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="hero-visual" class="hero-visual">
+          <div id="holo-core" class="holo-core">
+            <div class="holo-ring holo-ring--outer" aria-hidden="true"></div>
+            <div class="holo-ring holo-ring--inner" aria-hidden="true"></div>
+            <div class="holo-avatar-wrap">
+              <img src="photo/test.png" alt="Esraa Tamer Nagah" />
+            </div>
+          </div>
+
+          <div class="floating-chip floating-chip--1 glass-panel">⚡ AI &amp; Automation</div>
+          <div class="floating-chip floating-chip--2 glass-panel">🛰️ Hardware &amp; Sensors</div>
+          <div class="floating-chip floating-chip--3 glass-panel">💎 Clean Architecture</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Skills & Arsenal -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">02 // Technical Arsenal</span>
+          <h2 class="section-title">Software Meets Hardware</h2>
+          <p class="section-subtitle">
+            Bridging full-stack development, artificial intelligence, and real-world electronic systems with SOLID engineering principles.
+          </p>
+        </header>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03. Projects / Missions -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">03 // Featured Missions</span>
+          <h2 class="section-title">Engineering Projects</h2>
+          <p class="section-subtitle">
+            From AI sound classification to pure-analog solar trackers — explore live demos and technical builds.
+          </p>
+        </header>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04. Interactive 3D Certificate Vault -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">04 // Interactive 3D Vault</span>
+          <h2 class="section-title">Verified Certificates</h2>
+          <p class="section-subtitle">
+            Drag left or right, use keyboard arrow keys, and click the center certificate to enter distraction-free Reading Mode.
+          </p>
+        </header>
+
+        <div id="cert-stage-wrapper" class="cert-stage-wrapper reveal">
+          <!-- Floating Glass Elements -->
+          <div class="cert-floating-shard cert-shard-1" aria-hidden="true"></div>
+          <div class="cert-floating-shard cert-shard-2" aria-hidden="true"></div>
+          <div class="cert-floating-shard cert-shard-3" aria-hidden="true"></div>
+          <div class="cert-floating-shard cert-shard-4" aria-hidden="true"></div>
+
+          <div id="cert-carousel-viewport" class="carousel-viewport" aria-roledescription="carousel" aria-label="Certificates 3D Carousel">
+            <div id="cert-carousel-track" class="carousel-track"></div>
+          </div>
+
+          <div class="carousel-controls">
+            <button id="cert-prev" class="btn-shimmer carousel-nav-btn" type="button" aria-label="Previous certificate">←</button>
+            <div id="cert-dots" class="carousel-dots" role="tablist" aria-label="Certificate slides"></div>
+            <button id="cert-next" class="btn-shimmer carousel-nav-btn" type="button" aria-label="Next certificate">→</button>
+          </div>
+
+          <p class="carousel-hint">TIP: Drag with mouse / swipe • Use ← → Arrow keys • Click center card to zoom &amp; read</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel glass-panel reveal">
+          <span class="section-kicker">05 // Open Comms</span>
+          <h2 class="section-title">Let's Build Something Extraordinary</h2>
+          <p class="section-subtitle">
+            Available for software engineering, Odoo development, AI projects, and innovative collaborations.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:esraa37tamer@gmail.com" class="btn-shimmer btn-shimmer--primary">
+              📧 esraa37tamer@gmail.com
+            </a>
+            <a href="https://github.com/esraa37tamer" target="_blank" rel="noopener noreferrer" class="btn-shimmer">
+              🔗 GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/esraatamernagah/" target="_blank" rel="noopener noreferrer" class="btn-shimmer">
+              💼 LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Engineered for Esraa Tamer Nagah • Modular Static Architecture</p>
+    </div>
+  </footer>
+
+  <!-- Certificate Reading Mode Modal (Static, Zero-Distraction, Zoomable) -->
+  <div id="cert-reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cert-reader-title">
+    <div class="cert-reader-dialog">
+      <div class="cert-reader-toolbar">
+        <div class="cert-reader-info">
+          <h3 id="cert-reader-title">Certificate</h3>
+          <p id="cert-reader-sub"></p>
+        </div>
+        <div class="cert-reader-actions">
+          <button id="cert-zoom-out" class="reader-btn" type="button" aria-label="Zoom out">−</button>
+          <button id="cert-zoom-reset" class="reader-btn" type="button">100%</button>
+          <button id="cert-zoom-in" class="reader-btn" type="button" aria-label="Zoom in">+</button>
+          <button id="cert-reader-close" class="reader-btn" type="button" aria-label="Close reading mode">✕ Esc</button>
+        </div>
+      </div>
+      <div class="cert-reader-stage">
+        <img id="cert-reader-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Cinema Video Modal -->
+  <div id="video-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="video-modal-title">
+    <div class="video-modal-dialog">
+      <div class="cert-reader-toolbar">
+        <div class="cert-reader-info">
+          <h3 id="video-modal-title">Project Demo</h3>
+        </div>
+        <div class="cert-reader-actions">
+          <button id="video-modal-close" class="reader-btn" type="button">✕ Close</button>
+        </div>
+      </div>
+      <div class="video-frame-wrap">
+        <iframe id="video-modal-iframe" src="" allow="autoplay; encrypted-media" allowfullscreen title="Project Video Demo"></iframe>
+      </div>
+      <div class="video-modal-footer">
+        <span style="color: var(--text-secondary); font-size: 0.86rem;">If the Drive preview is restricted, open it directly:</span>
+        <a id="video-modal-external" href="#" target="_blank" rel="noopener noreferrer" class="btn-shimmer">Open in Google Drive ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
