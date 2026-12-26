@@ -81,8 +81,8 @@ export const PROJECTS_DATA = [
     image: "projects/water detector",
     tags: ["Sensors", "Automation", "Electronics"],
     mediaType: "drive-video",
-    url: "https://drive.google.com/file/d/1Q-7-92xd8kRPt1qAcONawYTnJGLIncrO/view?usp=sharing",
-    embedUrl: "https://drive.google.com/file/d/1Q-7-92xd8kRPt1qAcONawYTnJGLIncrO/preview",
+    url: "https://drive.google.com/file/d/1wRAoxaCB__rhPe6AexmqEuXTSmqMYfuR/view?usp=sharing",
+    embedUrl: "https://drive.google.com/file/d/1wRAoxaCB__rhPe6AexmqEuXTSmqMYfuR/preview",
     actionLabel: "Watch Demo",
     accent: "#06b6d4"
   },
